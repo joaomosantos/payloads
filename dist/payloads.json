@@ -39,12 +39,12 @@
     },
     {
       "name": "Prospero Manager",
-      "filename": "ProsperoMgr_v1.1.elf",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.1/ProsperoMgr.elf",
+      "filename": "ProsperoMgr_v1.2.elf",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2/ProsperoMgr.elf",
       "description": "All-In-One manager for your PS5!",
-      "version": "v1.1",
-      "last_update": "2026-09-28",
-      "checksum": "e7a6bb544adb2fb2a61aa9cc83b0ad15f70b32d7511a3de0f1fb88812f11983c"
+      "version": "v1.2",
+      "last_update": "2026-11-09",
+      "checksum": "127394cc4f1ac7347fea509e010e80bab7b5ee13d820665474cdc3928d173bce"
     },
     {
       "name": "PS5 Account Tools",
