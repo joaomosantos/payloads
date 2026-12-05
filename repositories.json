@@ -1,36 +1,20 @@
 {
   "repositories": [
     {
-      "name": "Game Compressor",
-      "releases": "https://github.com/juma-sayeh/PS5-Game-Compressor/releases"
-    },
-    {
-      "name": "LZ4 Game Compressor",
-      "releases": "https://github.com/gameboy829/PS5-LZ4-Game-Compressor/releases"
-    },
-    {
-      "name": "LZ4 Compression",
-      "releases": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases"
-    },
-    {
-      "name": "Kabuki PS5",
-      "releases": "https://github.com/stupiditytries/kabuki-ps5/releases"
-    },
-    {
-      "name": "Prospero Manager",
-      "releases": "https://github.com/notmaj0r/ProsperoMgr/releases"
-    },
-    {
       "name": "PS5 Account Tools",
       "releases": "https://github.com/MangoScango/ps5-account-tools/releases"
     },
     {
-      "name": "HomeHider",
+      "name": "Home Hider",
       "releases": "https://github.com/Euphoric-Dev/HomeHider/releases"
     },
     {
-      "name": "Linux Loader AIO",
-      "releases": "https://github.com/Wigglez-sudo/12.xx-linux-loader/releases"
+      "name": "Ps5 Linux",
+      "releases": "https://github.com/soniciso1/ps5-linux/releases"
+    },
+    {
+      "name": "GTAVI Patch",
+      "releases": "https://github.com/ZiZc3/VI-Patch/releases"
     }
   ]
 }
