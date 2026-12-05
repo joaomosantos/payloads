@@ -2,51 +2,6 @@
   "name": "Custom Payloads",
   "payloads": [
     {
-      "name": "Game Compressor",
-      "filename": "game-compressor_v1.0.4.elf",
-      "url": "https://github.com/juma-sayeh/PS5-Game-Compressor/releases/download/v1.0.4/game-compressor.elf",
-      "description": "Standalone PS5 payload for compressing, unpacking, validating, and repairing ShadowMountPlus-mounted games",
-      "version": "v1.0.4",
-      "last_update": "2026-08-21",
-      "checksum": "e55e90aaade13b6e0d4316c1597ef90a21b67a06475c3e25de054224bc1e941b"
-    },
-    {
-      "name": "LZ4 Game Compressor",
-      "filename": "LZ4-Game-Compressor_beta.7.elf",
-      "url": "https://github.com/gameboy829/PS5-LZ4-Game-Compressor/releases/download/beta.7/LZ4-Game-Compressor.elf",
-      "description": "LZ4 game compression for PS5 homebrew — beta.1",
-      "version": "beta.7",
-      "last_update": "2026-10-11",
-      "checksum": "e29d2c8c3c1f8718af8706db09b845d3732cef22058931a8b5d590f530382cde"
-    },
-    {
-      "name": "LZ4 Compression",
-      "filename": "lz4-compression_v1.6.4.elf",
-      "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.4/lz4-compression.elf",
-      "description": "Shrink PS5 games on the console itself with LZ4 asset packs and .ffpfsc compression.",
-      "version": "v1.6.4",
-      "last_update": "2026-10-26",
-      "checksum": "a7c1a956ebddfc92851822b7d0e71e22fa98fd69758bc17b77043b338bd495a4"
-    },
-    {
-      "name": "Kabuki PS5",
-      "filename": "kabuki-ps5_v0.2.0-rc.1.elf",
-      "url": "https://github.com/stupiditytries/kabuki-ps5/releases/download/v0.2.0-rc.1/kabuki-ps5.elf",
-      "description": "Kabuki: a native ShellUI control-centre overlay for the PS5 that homebrew can add tiles to",
-      "version": "v0.2.0-rc.1",
-      "last_update": "2026-10-17",
-      "checksum": "26419aa77b22c177b42032fb0af2c139823c4918ae046395e5a7eb50ee4ac0c6"
-    },
-    {
-      "name": "Prospero Manager",
-      "filename": "ProsperoMgr_v1.2.1.elf",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
-      "description": "All-In-One manager for your PS5!",
-      "version": "v1.2.1",
-      "last_update": "2026-11-15",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b"
-    },
-    {
       "name": "PS5 Account Tools",
       "filename": "ps5-account-tools-v1.2_v1.2.elf",
       "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.2/ps5-account-tools-v1.2.elf",
@@ -56,7 +11,7 @@
       "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a"
     },
     {
-      "name": "HomeHider",
+      "name": "Home Hider",
       "filename": "HomeHider_RELEASE-V2.1.elf",
       "url": "https://github.com/Euphoric-Dev/HomeHider/releases/download/RELEASE-V2.1/HomeHider.elf",
       "description": "A PS5 .elf Payload File that can edit/modify App Icons, App Background, Animated Background, App Name, Hide Apps, and Make Folders",
@@ -65,13 +20,22 @@
       "checksum": "ba4e135e11a2528048b1b5c21c252fed450c59a156203ff765e7bbffb82265ac"
     },
     {
-      "name": "Linux Loader AIO",
-      "filename": "ps5-linux-loader-12xx-ONLY-aio_12.xx.elf",
-      "url": "https://github.com/Wigglez-sudo/12.xx-linux-loader/releases/download/12.xx/ps5-linux-loader-12xx-ONLY-aio.elf",
-      "description": "Working Linux Loader For PS5 Firmware 12.00/12.02/12.20/12.40/12.60/12.70 — Phat and Slim",
-      "version": "12.xx",
-      "last_update": "2026-10-24",
-      "checksum": "42349dd534b3779e6b94e0c5679f984f3ec0266dd4e0dcd8640875f680ec2450"
+      "name": "Ps5 Linux",
+      "filename": "ps5-linux-loader-all8-13-pro-20261203_v2026.12.03-all8-13-pro.elf",
+      "url": "https://github.com/soniciso1/ps5-linux/releases/download/v2026.12.03-all8-13-pro/ps5-linux-loader-all8-13-pro-20261203.elf",
+      "description": "Run Linux on PS5: loader, kernel patches and image builder. 13.60 Pro (Viola) and 9.60 Oberon support.",
+      "version": "v2026.12.03-all8-13-pro",
+      "last_update": "2026-12-03",
+      "checksum": "0557cd9bef5492891ea5b17229e59164cb60456b1e12aeecad498185e0fe7674"
+    },
+    {
+      "name": "GTAVI Patch",
+      "filename": "vi-patch_v1.9.4.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.4/vi-patch.elf",
+      "description": "VI patches for PS5",
+      "version": "v1.9.4",
+      "last_update": "2026-12-04",
+      "checksum": "83bad0e843b0e7c51c29f0db70717458ac89df8f65ba44a0af748b40432d84b3"
     }
   ]
 }
