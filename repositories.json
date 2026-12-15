@@ -15,6 +15,10 @@
     {
       "name": "GTAVI Patch",
       "releases": "https://github.com/ZiZc3/VI-Patch/releases"
+    },
+     {
+      "name": "Vice Fx",
+      "releases": "https://github.com/windystrife/ps5-vicefx/releases"
     }
   ]
 }
