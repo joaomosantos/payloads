@@ -3,12 +3,12 @@
   "payloads": [
     {
       "name": "PS5 Account Tools",
-      "filename": "ps5-account-tools-v1.2_v1.2.elf",
-      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.2/ps5-account-tools-v1.2.elf",
-      "description": "Compile with latest SDK (13.60 prep)",
-      "version": "v1.2",
-      "last_update": "2026-09-19",
-      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a"
+      "filename": "ps5-account-tools-v1.3_v1.3.elf",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.3/ps5-account-tools-v1.3.elf",
+      "description": "- When activating an account, the tool with suggest existing ids tied to game saves or licenses found on the console. Useful if you've deactivated an account that has content tied to it and don't know the account id to restore it.",
+      "version": "v1.3",
+      "last_update": "2026-12-19",
+      "checksum": "1fab0ad19b8cea680935417b35d7263a62979a85dab6b5e8e20fd99ff3d9d91e"
     },
     {
       "name": "Home Hider",
@@ -39,12 +39,12 @@
     },
     {
       "name": "Vice Fx",
-      "filename": "ps5-fg-f8_fsr4-f8-20261217.elf",
-      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/fsr4-f8-20261217/ps5-fg-f8.elf",
+      "filename": "ps5-vicefx-1.0.0_v1.0.0.elf",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.0.0/ps5-vicefx-1.0.0.elf",
       "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
-      "version": "fsr4-f8-20261217",
-      "last_update": "2026-12-16",
-      "checksum": "3e247b93269c85fe9347b82049575d93b82fa4799f617c3f3b57b10cb0dc5a76"
+      "version": "v1.0.0",
+      "last_update": "2026-12-20",
+      "checksum": "9f2f118c01ebe27ff1a759c3122684d59df95ff0707fae3f041250a9cb457fe3"
     }
   ]
 }
