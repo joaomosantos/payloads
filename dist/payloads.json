@@ -39,12 +39,12 @@
     },
     {
       "name": "Vice Fx",
-      "filename": "ps5-vicefx-1.0.0_v1.0.0.elf",
-      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.0.0/ps5-vicefx-1.0.0.elf",
+      "filename": "ps5-vicefx-1.1.1_v1.1.1.elf",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.1/ps5-vicefx-1.1.1.elf",
       "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
-      "version": "v1.0.0",
-      "last_update": "2026-12-20",
-      "checksum": "a1f9216ba68a06be6af0c0767852184b9716e31ec3f2fef65e054606dc7a879f"
+      "version": "v1.1.1",
+      "last_update": "2026-12-23",
+      "checksum": "07734e8a01cb8efa04409abaf1ca3e3e709056989782c87aecd25b3b5dbc5fae"
     }
   ]
 }
