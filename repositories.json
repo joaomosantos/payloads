@@ -19,6 +19,10 @@
      {
       "name": "Vice Fx",
       "releases": "https://github.com/windystrife/ps5-vicefx/releases"
+    },
+    {
+      "name": "PS5 Disc Bypass",
+      "releases": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases"
     }
   ]
 }
