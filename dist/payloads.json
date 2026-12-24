@@ -39,12 +39,21 @@
     },
     {
       "name": "Vice Fx",
-      "filename": "ps5-vicefx-1.1.1_v1.1.1.elf",
-      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.1/ps5-vicefx-1.1.1.elf",
+      "filename": "ps5-vicefx-1.1.3-test1_v1.1.3-test1.elf",
+      "url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.3-test1/ps5-vicefx-1.1.3-test1.elf",
       "description": "ViceFX: FSR4 upscaling and frame generation for GTA VI on PS5 (fork of Swordpdf/ps5-mvfg)",
-      "version": "v1.1.1",
-      "last_update": "2026-12-23",
-      "checksum": "07734e8a01cb8efa04409abaf1ca3e3e709056989782c87aecd25b3b5dbc5fae"
+      "version": "v1.1.3-test1",
+      "last_update": "2026-12-24",
+      "checksum": "3d674cf6898f013f6c4ceb957571d015372d4535598d5884c50dededbe87478e"
+    },
+    {
+      "name": "PS5 Disc Bypass",
+      "filename": "ps5-ddd-bypass_v1.0.0.elf",
+      "url": "https://github.com/Gl0ttis/ps5-ddd-bypass/releases/download/v1.0.0/ps5-ddd-bypass.elf",
+      "description": "Bypass the detachable disc drive pairing requirement on PS5 firmware 7.00–13.60",
+      "version": "v1.0.0",
+      "last_update": "2026-12-24",
+      "checksum": "9c2fc3cc44196ceef227fe763ede1eeffaf7d94a87c34a6789134e093042387f"
     }
   ]
 }
